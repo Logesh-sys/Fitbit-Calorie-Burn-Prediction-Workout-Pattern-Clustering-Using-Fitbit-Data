@@ -1,0 +1,2 @@
+# Fitbit-Calorie-Burn-Prediction-Workout-Pattern-Clustering-Using-Fitbit-Data
+Unsupervised learning pipeline applied on Fitbit data to identify latent workout patterns. Features were encoded, scaled, and reduced using PCA. KMeans clustering segmented users by physiological response and intensity. Clustering quality was evaluated using Silhouette Score, with comparisons using Hierarchical and DBSCAN methods.
